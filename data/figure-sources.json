@@ -1,0 +1,46 @@
+[
+  {
+    "id": "tact-kv",
+    "source_url": "https://arxiv.org/pdf/2611.07593",
+    "pdf_page": 3,
+    "crop_points": [
+      107,
+      71,
+      506,
+      194
+    ]
+  },
+  {
+    "id": "sageagent",
+    "source_url": "https://arxiv.org/pdf/2607.09521",
+    "pdf_page": 3,
+    "crop_points": [
+      133,
+      115,
+      481,
+      334
+    ]
+  },
+  {
+    "id": "adafuse",
+    "source_url": "https://arxiv.org/pdf/2602.00347",
+    "pdf_page": 2,
+    "crop_points": [
+      89,
+      89,
+      523,
+      258
+    ]
+  },
+  {
+    "id": "medptq",
+    "source_url": "https://doi.org/10.1117/1.JMI.13.1.014006",
+    "figure": 2,
+    "description": "Unmodified original image from the published paper."
+  },
+  {
+    "id": "abdomenatlas",
+    "source": "images/AbdomenAtlas-8k.png",
+    "description": "Original figure already in the personal website repository."
+  }
+]
